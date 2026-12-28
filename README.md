@@ -4,6 +4,11 @@ Decides whether to approve, review or decline a card payment by asking which cho
 
 Most fraud projects stop at a score. A score of 20% on a $15 payment and on a $1,500 payment should not lead to the same decision, so this one prices each choice.
 
+**[Try the live demo](https://fraud-decision-engine-janhavi.streamlit.app/)** (made-up payments, may take a minute to wake up)
+
+<img width="2878" height="1448" alt="image" src="https://github.com/user-attachments/assets/092041e8-3ee3-4603-ac00-ebe767adb9c9" />
+
+
 ## Results
 
 <!-- results -->
