@@ -92,7 +92,7 @@ About 590,000 online card payments from Vesta, of which 3.5% are fraud. This rep
 
 ## Design choices
 
-- **Split by time.** Train on the oldest 60%, make every choice on the next 20%, and test once on the newest 20%.
+- **Split by time.** Train on the oldest 60%, make every choice on the next 20%, and report results on the newest 20%.
 - **No peeking.** Card history counts only earlier payments. It never uses past fraud labels, because a chargeback can arrive months later. Tests check both.
 - **Probabilities must be honest.** The score is multiplied by dollars, so 30% has to mean about 30%. Scores are calibrated on validation.
 - **Fair opponent.** The baseline is a dozen "if this and this" rules found in the training data, using only facts with a plain meaning. It gets the same costs and the same number of reviewers as the model.
